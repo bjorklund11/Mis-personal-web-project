@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Bjorklund - Resume</title>
+    <link rel="stylesheet" href="../CSS/clean-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">Joseph Bjorklund</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
+                <li><a href="discover.html" class="nav-link">Discover</a></li>
+                <li><a href="resume.html" class="nav-link active">Resume</a></li>
+                <li><a href="career.html" class="nav-link">Career</a></li>
+                <li><a href="game.html" class="nav-link">Game</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>My Resume</h1>
+                <p class="subtitle">Professional Experience & Qualifications</p>
+            </div>
+        </section>
+
+        <section class="section resume-section">
+            <div class="container">
+                <div class="resume-content">
+                    <div class="pdf-container">
+                        <iframe src="../files/Joseph_Bjorklund_Resume.pdf#toolbar=0&view=FitH" type="application/pdf" width="100%" height="100%"></iframe>
+                    </div>
+                    <div class="download-section">
+                        <a href="../files/Joseph_Bjorklund_Resume.pdf" download class="button primary">
+                            <i class="fas fa-download"></i> Download Resume (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Joseph Bjorklund. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/clean-script.js"></script>
+    <style>
+        .resume-section {
+            background-color: var(--color-background-alt);
+            padding: 3rem 0;
+        }
+
+        .resume-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        
+        .pdf-container {
+            margin: 2rem 0;
+            border: none;
+            border-radius: 0;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            height: 800px;
+            position: relative;
+        }
+
+        .pdf-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+        
+        .download-section {
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .download-section .button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.875rem 1.75rem;
+            font-size: 1rem;
+        }
+
+        .download-section .button i {
+            font-size: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .pdf-container {
+                height: 600px;
+            }
+
+            .resume-section {
+                padding: 2rem 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .pdf-container {
+                height: 500px;
+            }
+        }
+    </style>
+</body>
+</html>

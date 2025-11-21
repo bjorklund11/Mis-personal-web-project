@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Bjorklund - Discover UMD</title>
+    <link rel="stylesheet" href="../CSS/clean-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">Joseph Bjorklund</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
+                <li><a href="discover.html" class="nav-link active">Discover</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="career.html" class="nav-link">Career</a></li>
+                <li><a href="game.html" class="nav-link">Game</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Discover UMD</h1>
+                <p class="subtitle">Why I Chose the University of Minnesota Duluth</p>
+            </div>
+        </section>
+
+        <section id="duluth-video" class="section video-section">
+            <div class="container">
+                <div class="video-grid">
+                    <div class="video-content">
+                        <h2 class="section-title">Discover Duluth</h2>
+                        <p class="video-description">Experience the beauty and charm of Duluth through this video showcasing the area's stunning landscapes and vibrant community.</p>
+                    </div>
+                    <div class="video-container">
+                        <video id="duluth-video-player" playsinline controls>
+                            <source src="../videos/7gtuTEgC7ZLPZMdcqhVcQ.1034.mp4" type="video/mp4">
+                        </video>
+                        <button class="play-button">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-umd" class="section why-umd-section">
+            <div class="container">
+                <h2 class="section-title">Why I Chose UMD</h2>
+                <div class="content-wrapper">
+                    <div class="text-content">
+                        <p class="main-text">I chose to attend the University of Minnesota, Duluth because of the beautiful area and my friends also came to UMD. It has many pretty and unique locations including Superior and the beaches, the outdoor activities including hiking trails and Spirit Mountain ski hill, and the academic programs and opportunities that UMD offers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="favorites" class="section favorites-section">
+            <div class="container">
+                <h2 class="section-title">My Favorite UMD Experiences</h2>
+                <p class="section-description">These are some of the moments and places that have made my time at UMD truly special.</p>
+                
+                <div class="experiences-grid">
+                    <div class="experience-item">
+                        <div class="experience-icon">
+                            <i class="fas fa-skiing"></i>
+                        </div>
+                        <h3>Skiing at Spirit Mountain</h3>
+                        <p>Hitting the slopes at Spirit Mountain has been one of my favorite ways to unwind and enjoy the winter season.</p>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-icon">
+                            <i class="fas fa-monument"></i>
+                        </div>
+                        <h3>Enger Tower Views</h3>
+                        <p>Looking out at the city from Enger Tower provides breathtaking panoramic views of Duluth and Lake Superior.</p>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>Campus Life</h3>
+                        <p>The vibrant campus community and activities have created lasting friendships and memories.</p>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-icon">
+                            <i class="fas fa-umbrella-beach"></i>
+                        </div>
+                        <h3>Beach Days</h3>
+                        <p>Going to the beach offers a perfect escape to relax and enjoy the natural beauty of the area.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Joseph Bjorklund. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/clean-script.js"></script>
+    <script>
+        // Video play button functionality
+        const duluthVideoContainer = document.querySelector('#duluth-video .video-container');
+        const duluthVideo = document.getElementById('duluth-video-player');
+        const duluthPlayButton = document.querySelector('#duluth-video .play-button');
+
+        if (duluthPlayButton) {
+            duluthPlayButton.addEventListener('click', () => {
+                duluthVideo.play();
+                duluthVideoContainer.classList.add('playing');
+            });
+        }
+
+        if (duluthVideo) {
+            duluthVideo.addEventListener('pause', () => {
+                duluthVideoContainer.classList.remove('playing');
+            });
+
+            duluthVideo.addEventListener('play', () => {
+                duluthVideoContainer.classList.add('playing');
+            });
+        }
+    </script>
+    <style>
+        .video-section {
+            padding: 4rem 0;
+            background-color: var(--color-background);
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            background-color: var(--color-background-alt);
+            border-radius: 12px;
+        }
+
+        .video-content {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .video-content .section-title {
+            text-align: left;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .video-description {
+            color: var(--color-text-light);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .video-container {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+            aspect-ratio: 16/9;
+        }
+
+        .video-container video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            cursor: pointer;
+    display: flex;
+            align-items: center;
+    justify-content: center;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .play-button i {
+            color: var(--color-primary);
+            font-size: 24px;
+            margin-left: 4px;
+        }
+
+        .play-button:hover {
+            background: white;
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        .video-container.playing .play-button {
+            display: none;
+        }
+
+        .why-umd-section {
+            padding: 4rem 0;
+            background-color: var(--color-background-alt);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--color-text);
+    font-size: 2.5rem;
+}
+
+        .content-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .text-content {
+            background-color: var(--color-background);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .main-text {
+            color: var(--color-text-light);
+            font-size: 1.2rem;
+            line-height: 1.9;
+            text-align: center;
+        }
+
+        .favorites-section {
+            padding: 4rem 0;
+            background-color: var(--color-background-alt);
+        }
+
+        .section-description {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            color: var(--color-text-light);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .experiences-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .experience-item {
+            background-color: var(--color-background);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+        flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .experience-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+        }
+
+        .experience-icon {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+
+        .experience-item h3 {
+            color: var(--color-text);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .experience-item p {
+            color: var(--color-text-light);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 992px) {
+            .experiences-grid {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .video-content {
+    text-align: center;
+                padding: 1rem;
+            }
+
+            .video-content .section-title {
+                text-align: center;
+            }
+
+            .video-container {
+                aspect-ratio: 16/9;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .main-text {
+                font-size: 1.1rem;
+            }
+
+            .text-content {
+                padding: 2rem 1.5rem;
+            }
+
+            .video-section,
+            .why-umd-section,
+            .favorites-section {
+                padding: 3rem 0;
+            }
+
+            .section-description {
+                font-size: 1rem;
+                padding: 0 1rem;
+            }
+        }
+    </style>
+</body>
+</html>

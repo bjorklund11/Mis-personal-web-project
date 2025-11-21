@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="stylesheet" href="CSS/clean-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">Joseph Bjorklund</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
+                <li><a href="discover.html" class="nav-link">Discover</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="career.html" class="nav-link">Career</a></li>
+                <li><a href="game.html" class="nav-link">Game</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Welcome to My Personal Website!</h1>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="profile-image-container">
+                        <img src="images/5cdIzTDvPn3YPeUmTQ6vz.1020.jpg" alt="Joseph Bjorklund" class="profile-image">
+                    </div>
+                    <div class="about-content">
+                        <h2 class="section-title">About Me</h2>
+                        <p class="about-text">Hi, my name is Joseph Bjorklund, welcome to my personal website. I am currently pursuing a Bachelor's degree in Business Management at the University of Minnesota Duluth. When I'm not focusing on academics, you'll find me skiing down the slopes, playing basketball with friends, or cheering on the Minnesota Vikings. Skol!</p>
+                    </div>
+                </div>
+            </div>
+            <style>
+                .about {
+                    padding: 3rem 0;
+                    background-color: #f8f9fa;
+                }
+
+                .about-grid {
+                    display: grid;
+                    grid-template-columns: 400px 1fr;
+                    gap: 2rem;
+                    align-items: start;
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    padding: 0 1rem;
+                }
+
+                .profile-image-container {
+                    width: 100%;
+                }
+
+                .profile-image {
+                    width: 100%;
+                    height: auto;
+                    border-radius: 12px;
+                    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+                    transition: transform 0.3s ease;
+                }
+
+                .profile-image:hover {
+                    transform: scale(1.02);
+                }
+
+                .about-content {
+                    padding: 1rem 0;
+                }
+
+                .about-text {
+                    color: #333333;
+                    font-size: 1.1rem;
+                    line-height: 1.6;
+                    margin-top: 1.5rem;
+                }
+
+                @media (max-width: 992px) {
+                    .about-grid {
+                        grid-template-columns: 300px 1fr;
+                    }
+                }
+
+                @media (max-width: 768px) {
+                    .about-grid {
+                        grid-template-columns: 1fr;
+                        max-width: 600px;
+                    }
+
+                    .profile-image {
+                        max-width: 400px;
+                        margin: 0 auto;
+                        display: block;
+                    }
+
+                    .about-content {
+                        text-align: center;
+                    }
+                }
+            </style>
+        </section>
+
+        <section id="gallery" class="section gallery">
+            <div class="container">
+                <div class="photo-grid">
+                    <div class="photo-container">
+                        <img src="images/pS4ElgEwcHAVHRtHKpz2U.1020.jpg" alt="Winter skiing with friends" class="gallery-image">
+                        <div class="photo-caption">Winter skiing adventures</div>
+                    </div>
+                    <div class="photo-container">
+                        <img src="images/GBZUYcZOLrOP5DYwBFLkW.1020.jpg" alt="Summer basketball with friends" class="gallery-image">
+                        <div class="photo-caption">Summer basketball with friends</div>
+                    </div>
+                </div>
+                <style>
+                    .photo-container {
+                        position: relative;
+                        background-color: #f8f9fa;
+                    }
+                    .photo-caption {
+                        position: absolute;
+                        bottom: 0;
+                        left: 0;
+                        right: 0;
+                        background: rgba(0, 0, 0, 0.7);
+                        color: white;
+                        padding: 8px 12px;
+                        font-size: 0.9rem;
+                        border-bottom-left-radius: 12px;
+                        border-bottom-right-radius: 12px;
+                        opacity: 0;
+                        transition: opacity 0.3s ease;
+                    }
+                    .photo-container:hover .photo-caption {
+                        opacity: 1;
+                    }
+                </style>
+            </div>
+            <style>
+                .gallery {
+                    padding: 2rem 0;
+                    background-color: white;
+                }
+
+                .photo-grid {
+                    display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 2rem;
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    padding: 0 1rem;
+                }
+
+                .photo-container {
+                    aspect-ratio: 16/9;
+                    overflow: hidden;
+                    border-radius: 12px;
+                    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                    transition: transform 0.3s ease;
+                }
+
+                .photo-container:hover {
+                    transform: translateY(-5px);
+                    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+                }
+
+                .gallery-image {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    transition: transform 0.3s ease;
+                }
+
+                .gallery-image:hover {
+                    transform: scale(1.05);
+                }
+
+                @media (max-width: 768px) {
+                    .photo-grid {
+                        grid-template-columns: 1fr;
+                        max-width: 600px;
+                        gap: 1.5rem;
+                    }
+                }
+            </style>
+        </section>
+
+
+        <section id="welcome-video" class="section">
+            <div class="container">
+                <div class="welcome-grid">
+                    <div class="welcome-content">
+                        <h2 class="section-title">Welcome Video</h2>
+                    </div>
+                    <div class="video-container">
+                        <video id="welcome-video-player" playsinline controls>
+                            <source src="videos/video for MIS pt 2.mp4" type="video/mp4">
+                        </video>
+                        <button class="play-button">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <style>
+                .video-container {
+                    position: relative;
+                }
+                
+                .play-button {
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    background: rgba(255, 255, 255, 0.9);
+                    border: none;
+                    width: 60px;
+                    height: 60px;
+                    border-radius: 50%;
+                    cursor: pointer;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    transition: all 0.3s ease;
+                }
+
+                .play-button i {
+                    color: var(--primary-color);
+                    font-size: 24px;
+                    margin-left: 4px;
+                }
+
+                .play-button:hover {
+                    background: white;
+                    transform: translate(-50%, -50%) scale(1.1);
+                }
+
+                .video-container.playing .play-button {
+                    display: none;
+                }
+                .welcome-grid {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 2rem;
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    padding: 2rem 1rem;
+                    background-color: #f8f9fa;
+                    border-radius: 12px;
+                }
+
+                .welcome-content {
+                    padding: 2rem;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                }
+
+                .welcome-text {
+                    color: #333333;
+                    font-size: 1.1rem;
+                    line-height: 1.6;
+                    margin-top: 1.5rem;
+                }
+
+                .video-container {
+                    border-radius: 12px;
+                    overflow: hidden;
+                    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+                }
+
+                .video-container video {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+
+                @media (max-width: 768px) {
+                    .welcome-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .video-container {
+                        aspect-ratio: 16/9;
+                    }
+
+                    .welcome-content {
+                        text-align: center;
+                        padding: 1rem;
+                    }
+                }
+            </style>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Joseph Bjorklund. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/clean-script.js"></script>
+    <script>
+        const videoContainer = document.querySelector('.video-container');
+        const video = document.getElementById('welcome-video-player');
+        const playButton = document.querySelector('.play-button');
+
+        if (playButton) {
+            playButton.addEventListener('click', () => {
+                video.play();
+                videoContainer.classList.add('playing');
+            });
+        }
+
+        if (video) {
+            video.addEventListener('pause', () => {
+                videoContainer.classList.remove('playing');
+            });
+
+            video.addEventListener('play', () => {
+                videoContainer.classList.add('playing');
+            });
+        }
+    </script>
+</body>
+</html>
+

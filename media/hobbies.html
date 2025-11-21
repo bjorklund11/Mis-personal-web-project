@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Bjorklund - Hobbies</title>
+    <link rel="stylesheet" href="../CSS/clean-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">Joseph Bjorklund</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="hobbies.html" class="nav-link active">Hobbies</a></li>
+                <li><a href="discover.html" class="nav-link">Discover</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="career.html" class="nav-link">Career</a></li>
+                <li><a href="game.html" class="nav-link">Game</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>My Hobbies</h1>
+                <p class="subtitle">Exploring the great outdoors and staying active</p>
+            </div>
+        </section>
+
+        <section id="hobbies" class="section hobbies-section">
+            <div class="container">
+                <h2 class="section-title">My Favorite Hobbies</h2>
+                <p class="section-description">These three activities have shaped who I am and continue to bring joy, challenge, and adventure into my life.</p>
+                
+                <div class="hobbies-container">
+                    <!-- Skiing -->
+                    <div class="hobby-item">
+                        <div class="hobby-image-wrapper">
+                            <img src="../images/IMG_6927.jpg" alt="Skiing on the slopes" class="hobby-image">
+                        </div>
+                        <div class="hobby-text">
+                            <h3 class="hobby-title">
+                                <i class="fas fa-skiing"></i> Skiing
+                            </h3>
+                            <p class="hobby-description">I started skiing during my freshman year of high school with all of my friends. We started skiing at Wild Mountain and we go back to ski there every year. One of my favorite parts of skiing is the constant challenge to get better and learn new tricks.</p>
+                            <p class="hobby-story">One of my favorite stories from my first time skiing was when I tried to go down a black diamond and ended up flying into a ditch because I didn't know how to stop my skis.</p>
+                        </div>
+                    </div>
+
+                    <!-- Basketball -->
+                    <div class="hobby-item">
+                        <div class="hobby-image-wrapper basketball-image-wrapper">
+                            <img src="../images/IMG_6928.jpg" alt="Basketball with friends" class="hobby-image basketball-image">
+                        </div>
+                        <div class="hobby-text">
+                            <h3 class="hobby-title">
+                                <i class="fas fa-basketball-ball"></i> Basketball
+                            </h3>
+                            <p class="hobby-description">My love for basketball started very late. I was never that good at it and I didn't really play much in high school but after I graduated me and some of my closest friends started an AAU summer basketball team. Each summer we get to play about 10 competitive games of basketball against other teams in the league and we would always celebrate win or lose with a team meal after the game.</p>
+                            <p class="hobby-story">One of my favorite memories while playing basketball for the team was when I shot a half court at the end of the game and swished it.</p>
+                        </div>
+                    </div>
+
+                    <!-- Traveling -->
+                    <div class="hobby-item">
+                        <div class="hobby-image-wrapper">
+                            <img src="../images/IMG_6923.jpg" alt="Traveling and exploring" class="hobby-image">
+                        </div>
+                        <div class="hobby-text">
+                            <h3 class="hobby-title">
+                                <i class="fas fa-plane"></i> Traveling
+                            </h3>
+                            <p class="hobby-description">I have always loved to travel to different locations around the world and in the U.S. since I was a little kid. I enjoy experiencing other cultures and foods while getting to explore new places. I've gotten the opportunity to travel to many different states in the U.S. like Colorado, Florida, and California as well as places like the Caribbean and Bahamas.</p>
+                            <p class="hobby-story">One of my favorite places to travel was the Bahamas because I got to go to many different beaches, try plenty of new foods, and even jet ski on the ocean.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Joseph Bjorklund. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/clean-script.js"></script>
+    <style>
+        .hobbies-section {
+            padding: 4rem 0;
+            background-color: var(--color-background-alt);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--color-text);
+            font-size: 2.5rem;
+        }
+
+        .section-description {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            color: var(--color-text-light);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .hobbies-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 4rem;
+        }
+
+        .hobby-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            background-color: var(--color-background);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .hobby-item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .hobby-item:nth-child(even) {
+            direction: rtl;
+        }
+
+        .hobby-item:nth-child(even) > * {
+            direction: ltr;
+        }
+
+        .hobby-image-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4/3;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .hobby-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .basketball-image-wrapper {
+            background-color: var(--color-background-alt);
+        }
+
+        .basketball-image {
+            object-fit: contain;
+        }
+
+        .hobby-item:hover .hobby-image {
+            transform: scale(1.05);
+        }
+
+        .hobby-item:hover .basketball-image {
+            transform: scale(1.02);
+        }
+
+        .hobby-text {
+            padding: 1rem;
+        }
+
+        .hobby-title {
+            color: var(--color-text);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .hobby-title i {
+            color: var(--color-primary);
+            font-size: 1.75rem;
+        }
+
+        .hobby-description {
+            color: var(--color-text-light);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .hobby-story {
+            color: var(--color-text);
+            font-size: 1rem;
+            line-height: 1.7;
+            font-style: italic;
+            padding: 1.25rem;
+            background-color: var(--color-background-alt);
+            border-left: 4px solid var(--color-primary);
+            border-radius: 8px;
+        }
+
+        @media (max-width: 992px) {
+            .hobby-item {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .hobby-item:nth-child(even) {
+                direction: ltr;
+            }
+
+            .hobby-image-wrapper {
+                max-width: 600px;
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hobbies-container {
+                gap: 3rem;
+            }
+
+            .hobby-item {
+                padding: 1.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .section-description {
+                font-size: 1rem;
+                padding: 0 1rem;
+            }
+
+            .hobbies-section {
+                padding: 3rem 0;
+            }
+
+            .hobby-title {
+                font-size: 1.75rem;
+            }
+
+            .hobby-description {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</body>
+</html>
